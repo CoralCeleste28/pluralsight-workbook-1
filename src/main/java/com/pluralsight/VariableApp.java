@@ -8,7 +8,7 @@ public class VariableApp {
         String color = "Pink";
         int year = 2025;
         char initial = 'M';
-        boolean havepet = true;
+        boolean hasPet = true;
         String niceMessage = "Have a nice day!";
 
         int daysInWeek = 7;
@@ -19,7 +19,7 @@ public class VariableApp {
         System.out.println("My favorite color is: " + color);
         System.out.println("I started Year Up in: " + year);
         System.out.println("My middle inital is: " + initial);
-        System.out.println("Do you have a pet: " + havepet);
+        System.out.println("Do you have a pet: " + hasPet);
         System.out.println(niceMessage);
 
         System.out.println("There are " + daysInWeek + " days in a week.");
